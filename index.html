@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pythagoras Calculator by Samar</title>
+</head>
+
+<body style="font-family:Arial;text-align:center;background:#e3f2fd">
+
+<h1>Pythagoras Calculator</h1>
+<h3>by Samar</h3>
+
+<input type="number" id="a" placeholder="Enter side a"><br><br>
+<input type="number" id="b" placeholder="Enter side b"><br><br>
+
+<button onclick="calculate()">Calculate</button>
+
+<h2 id="result"></h2>
+
+<script>
+function calculate(){
+let a=document.getElementById("a").value;
+let b=document.getElementById("b").value;
+let c=Math.sqrt(a*a+b*b);
+document.getElementById("result").innerHTML="Hypotenuse = "+c;
+}
+</script>
+
+</body>
+</html>
